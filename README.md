@@ -8,6 +8,7 @@
   <a href="https://vimp.app">vimp.app</a> &middot;
   <a href="https://discord.gg/PAAVfqVw6M">Discord</a> &middot;
   <a href="https://fluxer.gg/d1mOVKb1">Fluxer</a> &middot;
+  <a href="README.zh-CN.md">简体中文</a> &middot;
   <a href="docs/README.md">Docs</a>
 </p>
 
